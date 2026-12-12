@@ -76,6 +76,75 @@ Example write-up:
 This program reads three names and scores, prints a table that lines up, and writes the same table to a file. setw and left/right set the columns. A struct holds each row. A pointer is used to update a count. I used getline so a name can have a space.
 ```
 
+# CIS 5 Final Project: Student Score Report
+
+**Course:** CIS 5, Programming Concepts and Methodology I  
+**College:** Moreno Valley College  
+**Semester:** Fall 2026  
+**Student:** Mason A
+
+## Program Description
+
+My program is a Student Score Report system written in C++. It collects the names and scores of three students, calculates their class average, and displays a report showing each student's score and whether they passed.
+
+The program considers scores of 70 or higher passing. It also saves the completed report into a text file named `student_report.txt`.
+
+## C++ Concepts Used
+
+This project uses the following concepts from CIS 5:
+
+- Variables to store student information and calculate the average.
+- If/else statements to determine passing results and check whether the report file opened.
+- For loops to collect and display student information.
+- Functions to organize the program into separate tasks.
+- Arrays to store information for three students.
+- Pointers to access student information.
+- References to pass student information into a function.
+- Strings to store student names.
+- Structs to organize each student's name and score.
+- `iostream` for keyboard input and console output.
+- `iomanip` and `setw()` to format the report.
+- `fstream` to create and write the report to a text file.
+
+## How to Run
+
+Compile the program using:
+
+```bash
+g++ -std=c++17 -Wall -Wextra -o final main.cpp
+```
+
+Then run it using:
+
+```bash
+./final
+```
+
+On Windows, run:
+
+```bash
+final.exe
+```
+
+## Sample Run
+
+STUDENT SCORE REPORT
+Name                Score       Result
+----------------------------------------
+tyler               10.00       Needs Improvement
+john                80.00       Passing
+doe                 60.00       Needs Improvement
+----------------------------------------
+Class Average: 50.00
+
+
+## Output File
+
+The program creates a file named `student_report.txt`. The file contains the student names, scores, passing results, and class average.
+
+## What I Learned
+
+Through this project, I practiced combining multiple C++ concepts into one program. I learned how to organize information with structs and arrays, separate tasks into functions, calculate averages using loops, and save information to a text file.
 ## Demo Video
 
 Record a short video in which you show your editor or Codespaces, scroll through your source code, and run the program. Host the video on Google Drive or YouTube, and set the sharing permissions so that the instructor can view it. Paste the link in the space below.
